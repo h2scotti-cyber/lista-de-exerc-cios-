@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 8</title>
+</head>
+
+<body>
+    <a href="index.html"> ⬅</a>
+    <h1>Exercício 8 - Tabuada</h1>
+    <p id="mensagem"></p>
+
+    <script>
+        let num = Number(prompt("Digite um número para ver sua tabuada: "));
+        let tabuada = "";
+
+        for (let i = 1; i <= 10; i++) {
+            tabuada += `${num} x ${i} = ${num * i}<br>`;
+        }
+
+        document.getElementById('mensagem').innerHTML = tabuada;
+    </script>
+</body>
+
+</html>
